@@ -1,0 +1,3 @@
+[2026-12-11T04:17:51Z] SessionStart
+[2026-12-11T04:17:52Z] UserPromptSubmit (capture=no) «~/.agents/skills/ ├── pdf-processing/ │   ├── SKILL.md  »
+[2026-12-11T04:18:33Z] UserPromptSubmit (capture=no) «<task-notification> <task-type>queued-remote-notifications</task-type>»

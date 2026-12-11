@@ -1,0 +1,5 @@
+[2026-12-11T04:18:41Z] SessionStart
+[2026-12-11T04:18:42Z] UserPromptSubmit (capture=no) «~/.agents/skills/ ├── pdf-processing/ │   ├── SKILL.md  »
+[2026-12-11T04:19:29Z] UserPromptSubmit (capture=no) «--- name: roll-dice description: Roll dice using a random number gener»
+[2026-12-11T19:46:57Z] SessionStart
+[2026-12-11T19:47:02Z] UserPromptSubmit (capture=no) «Permission granted for this exact command only, as one whole string: "»
